@@ -1,0 +1,1 @@
+Pour la réalisation de cette application web on va utiliser des langages de programmation comme java,(html et css) et php et des éditeurs. 
