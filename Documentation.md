@@ -1,1 +1,1 @@
-Pour la réalisation de cette application web on va utiliser des langages de programmation comme java,(html et css) et php et des éditeurs. 
+Pour la réalisation de cette application web on va utiliser des langages de programmation comme java,(html et css) et php et des éditeurs. Pour  que notre application web  devient dynamique on va utiliser encore du javascript et du bootstrap
